@@ -1,0 +1,1432 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2026-12-06T03:15:49Z",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "way/280081133",
+      "properties": {
+        "@id": "way/280081133",
+        "addr:city": "Brooklyn",
+        "addr:housenumber": "106B",
+        "addr:postcode": "11222",
+        "addr:state": "NY",
+        "addr:street": "Nassau Avenue",
+        "amenity": "bank",
+        "brand": "Payomatic",
+        "brand:wikidata": "Q48742899",
+        "building": "yes",
+        "height": "12.7",
+        "name": "Payomatic",
+        "nycdoitt:bin": "3066771",
+        "shop": "money_lender",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9494466,
+          40.724035
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/280317402",
+      "properties": {
+        "@id": "way/280317402",
+        "amenity": "payment_centre",
+        "building": "yes",
+        "height": "3.4",
+        "name": "Pay-O-Matic",
+        "nycdoitt:bin": "4056318",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.8961411,
+          40.7399173
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/282330390",
+      "properties": {
+        "@id": "way/282330390",
+        "addr:housenumber": "87-03",
+        "addr:street": "Lefferts Boulevard",
+        "building": "yes",
+        "height": "3.2",
+        "name": "CFSC",
+        "nycdoitt:bin": "4539532",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.8306695,
+          40.6998768
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2494113944",
+      "properties": {
+        "@id": "node/2494113944",
+        "addr:housenumber": "151",
+        "addr:postcode": "11205",
+        "addr:street": "Vanderbilt Avenue",
+        "atm": "yes",
+        "name": "Pay-o-matic",
+        "office": "financial",
+        "opening_hours": "Mo-Th 08:00-20:00; Fr 08:00-21:00; Sa 09:00-19:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9697259,
+          40.6933996
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2550646221",
+      "properties": {
+        "@id": "node/2550646221",
+        "addr:housenumber": "2510B",
+        "addr:postcode": "10306",
+        "addr:street": "Hylan Boulevard",
+        "brand": "Payomatic",
+        "brand:wikidata": "Q48742899",
+        "name": "Payomatic",
+        "shop": "money_lender"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1095803,
+          40.5698863
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2562438636",
+      "properties": {
+        "@id": "node/2562438636",
+        "addr:housenumber": "358",
+        "addr:postcode": "10030",
+        "addr:street": "West 145th Street",
+        "amenity": "bureau_de_change",
+        "atm": "yes",
+        "name": "CFSC",
+        "office": "financial",
+        "official_name": "Community Financial Service Centers",
+        "opening_hours": "24/7",
+        "phone": "+1-212-368-1657",
+        "website": "https://locations.cfsc.com/cfsc-checks-cashed-358-w-145th-82920f09bf48"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9445884,
+          40.8237853
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2566640810",
+      "properties": {
+        "@id": "node/2566640810",
+        "addr:housenumber": "553",
+        "addr:postcode": "11225",
+        "addr:street": "Flatbush Avenue",
+        "name": "Carmine Corbisiero Check Cashing",
+        "office": "financial"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9604682,
+          40.6604165
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2567902058",
+      "properties": {
+        "@id": "node/2567902058",
+        "addr:housenumber": "531",
+        "addr:postcode": "11216",
+        "addr:street": "Eastern Parkway",
+        "amenity": "money_transfer",
+        "atm": "yes",
+        "name": "Pay-o-matic",
+        "office": "financial",
+        "opening_hours": "Mo-Fr 08:00-20:00; Sa 08:00-19:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9507326,
+          40.6702652
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2567991679",
+      "properties": {
+        "@id": "node/2567991679",
+        "addr:housenumber": "112",
+        "addr:postcode": "11206",
+        "addr:street": "Tompkins Avenue",
+        "alt_name": "Community Financial Service Centers",
+        "atm": "yes",
+        "description": "check cashing, bill pay, Western Union money wires",
+        "name": "CFSC",
+        "office": "money_transfer",
+        "opening_hours": "Mo-Sa 07:30-19:45"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9464601,
+          40.6953548
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2822953572",
+      "properties": {
+        "@id": "node/2822953572",
+        "addr:housenumber": "11",
+        "addr:postcode": "10467",
+        "addr:street": "East Gun Hill Road",
+        "amenity": "bank",
+        "brand": "Western Union",
+        "name": "Pay-O-Matic Money Center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.8807867,
+          40.8826304
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2827624705",
+      "properties": {
+        "@id": "node/2827624705",
+        "addr:housenumber": "316",
+        "addr:postcode": "11231",
+        "addr:street": "Hamilton Avenue",
+        "description": "check cashing, money orders, bill pay, Western Union money wires",
+        "money_transfer": "Moneygram",
+        "name": "Checks & More",
+        "office": "financial",
+        "opening_hours": "Mo-We 08:00-18:00; Th-Fr 08:00-18:30; Sa 08:00-16:30"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.0011866,
+          40.6754015
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2844942225",
+      "properties": {
+        "@id": "node/2844942225",
+        "addr:housenumber": "46-16",
+        "addr:postcode": "11377",
+        "addr:street": "Queens Boulevard",
+        "name": "Pay-o-Matic",
+        "opening_hours": "Mo-Th 07:00-22:00; Fr 07:00-23:00; Sa, Su 08:00-21:00",
+        "phone": "+1 516-496-1970",
+        "shop": "money_lender",
+        "website": "https://www.payomatic.com/stores/ny/Sunnyside/46-14-Queens-Blvd/415/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9181487,
+          40.7428069
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2884112817",
+      "properties": {
+        "@id": "node/2884112817",
+        "addr:housenumber": "38-10",
+        "addr:postcode": "11372",
+        "addr:street": "Junction Boulevard",
+        "brand": "PLS Financial Services",
+        "brand:wikidata": "Q126717580",
+        "name": "PLS",
+        "shop": "money_lender"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.8696586,
+          40.7492751
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3854507957",
+      "properties": {
+        "@id": "node/3854507957",
+        "addr:housenumber": "128",
+        "addr:street": "East 29th Street",
+        "amenity": "money_transfer",
+        "name": "Community Financial Services Center",
+        "shop": "money_lender"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9822078,
+          40.7432333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4559289813",
+      "properties": {
+        "@id": "node/4559289813",
+        "addr:housenumber": "25",
+        "addr:postcode": "11201",
+        "addr:street": "Willoughby Street",
+        "atm": "yes",
+        "description": "check cashing, bill pay, money orders, currency exchange, Western Union money wires",
+        "money_transfer": "western_union",
+        "money_transfer:website": "https://location.westernunion.com/us/ny/brooklyn/4945eea432df3a85d3d8594b7464c4e5",
+        "name": "The Check Cashing Place",
+        "office": "financial",
+        "opening_hours": "24/7",
+        "operator": "CFSC",
+        "shop": "money_lender"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9878346,
+          40.6923695
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4877065202",
+      "properties": {
+        "@id": "node/4877065202",
+        "addr:housenumber": "29",
+        "addr:postcode": "11217",
+        "addr:street": "Flatbush Avenue",
+        "atm": "yes",
+        "check_date": "2026-03-07",
+        "description": "check cashing, money orders, Western Union money wires",
+        "money_transfer": "Western Union",
+        "name": "PL$",
+        "office": "financial",
+        "opening_hours": "24/7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9799489,
+          40.6878243
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4995844726",
+      "properties": {
+        "@id": "node/4995844726",
+        "amenity": "money_transfer",
+        "brand": "Payomatic",
+        "brand:wikidata": "Q48742899",
+        "check_date": "2026-10-13",
+        "name": "Payomatic",
+        "shop": "money_lender"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9476079,
+          40.7478691
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5025316053",
+      "properties": {
+        "@id": "node/5025316053",
+        "addr:housenumber": "1869",
+        "addr:street": "2nd Avenue",
+        "atm": "yes",
+        "brand": "Community Financial Service Centers",
+        "name": "CFSC",
+        "opening_hours": "Mo-Fr 06:45-20:30; Sa 06:45-18:30",
+        "phone": "+1-212-722-8831",
+        "shop": "money_lender",
+        "website": "https://locations.cfsc.com/cfsc-checks-cashed-1869-2nd-ave-3499179afd9c"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9470794,
+          40.7845737
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5209292564",
+      "properties": {
+        "@id": "node/5209292564",
+        "addr:housenumber": "3137",
+        "addr:street": "Fulton Street",
+        "name": "David's Check Cashing",
+        "office": "financial"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.8793015,
+          40.6817445
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5764856769",
+      "properties": {
+        "@id": "node/5764856769",
+        "addr:housenumber": "105-22",
+        "addr:street": "Northern Boulevard",
+        "name": "PL$ Check Casher",
+        "shop": "money_transfer"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.8629079,
+          40.7576114
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5782487407",
+      "properties": {
+        "@id": "node/5782487407",
+        "addr:housenumber": "23-05",
+        "addr:street": "31st Street",
+        "amenity": "money_transfer",
+        "name": "David's Check Cashing"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9129225,
+          40.7740882
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5941117973",
+      "properties": {
+        "@id": "node/5941117973",
+        "atm": "yes",
+        "description": "check cashing, money orders, bill pay, MoneyGram money wires",
+        "money_transfer": "MoneyGram",
+        "name": "Checks & More",
+        "office": "financial",
+        "opening_hours": "Mo-We 08:00-20:00; Th-Fr 08:00-22:00; Sa 08:00-20:00; Su 09:00-17:00",
+        "phone": "+1-718-768-1144"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9890528,
+          40.6703075
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6020021844",
+      "properties": {
+        "@id": "node/6020021844",
+        "addr:housenumber": "122-11",
+        "addr:street": "Guy R. Brewer Boulevard",
+        "amenity": "money_transfer",
+        "name": "ATN Check Cashed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.7798238,
+          40.6791084
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6121849222",
+      "properties": {
+        "@id": "node/6121849222",
+        "addr:housenumber": "247-12",
+        "addr:street": "South Conduit Avenue",
+        "name": "Pay-o-Matic",
+        "shop": "money_transfer"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.7307213,
+          40.6652242
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6217633362",
+      "properties": {
+        "@id": "node/6217633362",
+        "addr:housenumber": "114-08",
+        "addr:street": "Merrick Boulevard",
+        "amenity": "money_transfer",
+        "name": "Check Cashing",
+        "opening_hours": "Mo-Th 08:00-18:00; Fr 08:00-19:00; Su off",
+        "phone": "+1-718-526-7007"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.7792072,
+          40.6913462
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6549970172",
+      "properties": {
+        "@id": "node/6549970172",
+        "amenity": "money_transfer",
+        "atm": "yes",
+        "description": "checks cashed, money orders, and Western Union money wires",
+        "money_transfer": "western_union",
+        "money_transfer:website": "https://location.westernunion.com/us/ny/brooklyn/dbcfa0e669f81975943b4fa2618cbdf7",
+        "name": "CFSC",
+        "office": "financial",
+        "opening_hours": "Mo-Sa 07:15-22:30"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9340514,
+          40.696992
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6554155367",
+      "properties": {
+        "@id": "node/6554155367",
+        "addr:housenumber": "147-03",
+        "addr:street": "Guy R. Brewer Boulevard",
+        "name": "Pay-O-Matic",
+        "shop": "money_lender"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.7678802,
+          40.6608633
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6845627222",
+      "properties": {
+        "@id": "node/6845627222",
+        "addr:housenumber": "2254",
+        "addr:street": "1st Avenue",
+        "check_date": "2023-08-19",
+        "name": "CFSC",
+        "opening_hours": "24/7",
+        "shop": "money_lender"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9353309,
+          40.7957783
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6874272046",
+      "properties": {
+        "@id": "node/6874272046",
+        "amenity": "money_transfer",
+        "atm": "yes",
+        "description": "check cashing, money orders, bill pay, and Western Union money wires",
+        "money_transfer": "Western Union",
+        "name": "PL$",
+        "office": "financial",
+        "opening_hours": "24/7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9971347,
+          40.661006
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6909319744",
+      "properties": {
+        "@id": "node/6909319744",
+        "addr:housenumber": "1708",
+        "addr:postcode": "11213",
+        "addr:street": "Atlantic Avenue",
+        "name": "David's Check Cashing",
+        "office": "financial",
+        "opening_hours": "Mo-We 08:30-18:00, Th-Fr 08:30-19:00, Sa 09:00-17:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.933958,
+          40.6773985
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7126242783",
+      "properties": {
+        "@id": "node/7126242783",
+        "addr:city": "Ridgewood",
+        "addr:housenumber": "1534",
+        "addr:postcode": "11237",
+        "addr:state": "NY",
+        "addr:street": "Myrtle Avenue",
+        "amenity": "money_transfer",
+        "name": "David's Check Cashing",
+        "opening_hours": "24/7",
+        "phone": "+1-718-366-2780",
+        "website": "http://www.davidsfinancial.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9121396,
+          40.6993047
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7781914559",
+      "properties": {
+        "@id": "node/7781914559",
+        "amenity": "payment_centre",
+        "name": "Page Check Cashing"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.2344564,
+          40.5238261
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7951223518",
+      "properties": {
+        "@id": "node/7951223518",
+        "addr:housenumber": "590",
+        "addr:street": "8th Avenue",
+        "amenity": "payment_centre",
+        "brand": "Payomatic",
+        "brand:wikidata": "Q48742899",
+        "name": "Payomatic",
+        "shop": "money_lender"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9911581,
+          40.7550246
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8265230617",
+      "properties": {
+        "@id": "node/8265230617",
+        "amenity": "payment_centre",
+        "name": "PLS Check Cashing"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1656458,
+          40.5881403
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8572129667",
+      "properties": {
+        "@id": "node/8572129667",
+        "amenity": "money_transfer",
+        "name": "CFSC"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9247053,
+          40.827146
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8930808499",
+      "properties": {
+        "@id": "node/8930808499",
+        "amenity": "payment_centre",
+        "name": "Pay O Matic"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.8278209,
+          40.8328205
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9207461988",
+      "properties": {
+        "@id": "node/9207461988",
+        "addr:housenumber": "53-05",
+        "addr:street": "108th Street",
+        "amenity": "money_transfer",
+        "check_date": "2024-09-27",
+        "name": "Payomatic",
+        "opening_hours": "Mo-We 09:00-20:00; Th,Sa 08:00-20:00; Fr 08:00-21:00; Su off",
+        "operator": "Western Union",
+        "website": "https://www.payomatic.com/stores/ny/Corona/53-05-108th-Street/412/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.8543486,
+          40.7425114
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9353655434",
+      "properties": {
+        "@id": "node/9353655434",
+        "amenity": "money_transfer",
+        "name": "CFSC",
+        "opening_hours": "Mo-Fr 08:00-18:45; Sa 08:00-16:30"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.8977505,
+          40.7247921
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9429324284",
+      "properties": {
+        "@id": "node/9429324284",
+        "amenity": "money_transfer",
+        "atm": "yes",
+        "money_transfer": "western_union",
+        "name": "Pay-o-matic",
+        "office": "financial",
+        "opening_hours": "Mo-We 08:00-18:00; Th-Fr 08:00-19:00; Sa 08:00-18:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9586188,
+          40.6693173
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9431874770",
+      "properties": {
+        "@id": "node/9431874770",
+        "amenity": "money_transfer",
+        "atm": "yes",
+        "name": "Pay-o-matic",
+        "office": "financial",
+        "opening_hours": "Mo-We 08:00-19:00; Th-Fr 08:00-20:00; Sa 08:00-18:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.0171943,
+          40.6417217
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9432153002",
+      "properties": {
+        "@id": "node/9432153002",
+        "amenity": "money_transfer",
+        "name": "Pay-o-matic",
+        "office": "financial",
+        "opening_hours": "Mo-Tu 07:00-22:00; We-Fr 07:00-23:00; Sa 07:00-22:00; Su 07:00-21:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.0139344,
+          40.6448644
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9670464382",
+      "properties": {
+        "@id": "node/9670464382",
+        "brand": "Payomatic",
+        "brand:wikidata": "Q48742899",
+        "check_date": "2025-04-24",
+        "name": "Payomatic",
+        "shop": "money_lender"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9138883,
+          40.6846876
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9713083269",
+      "properties": {
+        "@id": "node/9713083269",
+        "addr:city": "Springfield Gardens",
+        "addr:housenumber": "217-01",
+        "addr:postcode": "11413",
+        "addr:state": "NY",
+        "addr:street": "Merrick Boulevard",
+        "check_date": "2024-07-15",
+        "fax": "+1-718-528-2853",
+        "name": "JTS Check Cashing",
+        "office": "financial",
+        "phone": "+1-718-528-2855",
+        "website": "https://jtscheckcashing.com"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.7519485,
+          40.6800858
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10539967208",
+      "properties": {
+        "@id": "node/10539967208",
+        "addr:city": "Brooklyn",
+        "addr:housenumber": "286",
+        "addr:postcode": "11235",
+        "addr:state": "NY",
+        "addr:street": "Brighton Beach Avenue",
+        "amenity": "payment_centre",
+        "brand": "Payomatic",
+        "brand:wikidata": "Q48742899",
+        "check_date": "2026-02-01",
+        "name": "Payomatic",
+        "opening_hours": "Mo 09:00-20:00; Th,Fr 08:00-21:00; Sa,Su 10:00-19:00; Tu,We 08:00-20:00",
+        "payment:cash": "yes",
+        "payment:credit_cards": "yes",
+        "payment:debit_cards": "yes",
+        "shop": "money_lender",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9644421,
+          40.5768026
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10563397889",
+      "properties": {
+        "@id": "node/10563397889",
+        "atm": "yes",
+        "name": "CFSC",
+        "office": "financial",
+        "official_name": "Community Financial Service Centers",
+        "opening_hours": "Mo-Fr 07:00-21:30; Sa 07:00-19:30; Su 07:00-17:30"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9595526,
+          40.6550721
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10566113999",
+      "properties": {
+        "@id": "node/10566113999",
+        "atm": "yes",
+        "name": "Pay-O-Matic",
+        "office": "financial",
+        "opening_hours": "Mo-Tu 09:00-18:00; We-Th 09:00-19:00; Fr 08:00-19:00; Sa 09:00-16:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9604501,
+          40.6941954
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10759831086",
+      "properties": {
+        "@id": "node/10759831086",
+        "amenity": "money_transfer",
+        "brand": "PLS Financial Services",
+        "brand:wikidata": "Q126717580",
+        "name": "PLS",
+        "shop": "money_lender"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1638626,
+          40.6267185
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10871915774",
+      "properties": {
+        "@id": "node/10871915774",
+        "atm": "yes",
+        "name": "Payomatic",
+        "office": "financial",
+        "opening_hours": "Mo-We 08:00-20:00; Th-Fr 07:00-21:00; Su 10:00-20:00",
+        "website": "https://www.payomatic.com/stores/ny/Brooklyn/2201-Bedford-Avenue/139/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9556368,
+          40.6502129
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10908603322",
+      "properties": {
+        "@id": "node/10908603322",
+        "amenity": "money_transfer",
+        "name": "Castle Check Cashing"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.8663839,
+          40.845338
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10968042917",
+      "properties": {
+        "@id": "node/10968042917",
+        "atm": "yes",
+        "name": "Payomatic",
+        "office": "financial",
+        "opening_hours": "Mo-We 09:00-19:00; Fr 08:00-20:00; Sa 09:00-16:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9522118,
+          40.7065966
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11003412887",
+      "properties": {
+        "@id": "node/11003412887",
+        "atm": "yes",
+        "name": "Payomatic",
+        "office": "financial",
+        "opening_hours": "Mo-We 07:00-21:00; Th-Fr 07:00-22:00; Sa 07:00-21:00; Su 08:00-20:00",
+        "phone": "+1-718-856-3500",
+        "website": "https://www.payomatic.com/stores/ny/Brooklyn/1908-Church-Ave/111/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9618164,
+          40.6497722
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11085488171",
+      "properties": {
+        "@id": "node/11085488171",
+        "amenity": "money_transfer",
+        "name": "David's Check Cashing"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9198307,
+          40.6884184
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11097774373",
+      "properties": {
+        "@id": "node/11097774373",
+        "addr:housenumber": "2033",
+        "addr:street": "2nd Avenue",
+        "name": "CFSC",
+        "opening_hours": "Mo-Fr 06:30-21:00; Sa 06:30-19:00; Su 08:30-18:00",
+        "shop": "money_lender"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.943313,
+          40.7897409
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11155209886",
+      "properties": {
+        "@id": "node/11155209886",
+        "name": "Page Check Cashing",
+        "shop": "money_lender"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1677938,
+          40.5597293
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11300452752",
+      "properties": {
+        "@id": "node/11300452752",
+        "addr:housenumber": "99",
+        "addr:postcode": "10009",
+        "addr:street": "Avenue C",
+        "alt_name": "CFSC Checks Cashed Avenue C",
+        "name": "CFSC",
+        "office": "financial",
+        "official_name": "Community Financial Service Centers",
+        "phone": "+1-212-324-1111",
+        "website": "https://locations.cfsc.com/cfsc-checks-cashed-avenue-c-b66d43a0ce14"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9791672,
+          40.7239086
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11681803434",
+      "properties": {
+        "@id": "node/11681803434",
+        "name": "Payomatic",
+        "office": "financial"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.8448281,
+          40.6797627
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11777067906",
+      "properties": {
+        "@id": "node/11777067906",
+        "addr:housenumber": "58-14",
+        "addr:street": "Roosevelt Avenue",
+        "name": "Pay-O-Matic",
+        "opening_hours": "Mo-We 09:00-18:00; Th 10:00-18:00; Fr 09:00-19:00; Sa 09:00-17:00",
+        "phone": "+1 516-496-1970",
+        "shop": "money_lender",
+        "website": "https://www.payomatic.com/stores/ny/Woodside/58-14-Roosevelt-Ave/414/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9060013,
+          40.7452433
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11788048287",
+      "properties": {
+        "@id": "node/11788048287",
+        "addr:city": "Brooklyn",
+        "addr:housenumber": "254",
+        "addr:postcode": "11212",
+        "addr:state": "NY",
+        "addr:street": "Livonia Avenue",
+        "amenity": "money_transfer",
+        "brand": "PAY-O-MATIC",
+        "name": "PAY-O-MATIC",
+        "opening_hours": "Mo-Th 08:00-20:00; Fr 07:00-20:00; Sa 08:00-19:00; Su 08:00-17:00",
+        "website": "https://www.payomatic.com/stores/ny/brooklyn/254-livonia-ave/108/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9083363,
+          40.6624265
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11829497824",
+      "properties": {
+        "@id": "node/11829497824",
+        "addr:housenumber": "158",
+        "addr:postcode": "11206",
+        "addr:street": "Marcus Garvey Boulevard",
+        "name": "Pay-O-Matic",
+        "office": "financial"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9401646,
+          40.692915
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11976751752",
+      "properties": {
+        "@id": "node/11976751752",
+        "addr:housenumber": "319",
+        "name": "CFSC Checks Cashed",
+        "shop": "money_lender"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9323339,
+          40.84849
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12367848921",
+      "properties": {
+        "@id": "node/12367848921",
+        "addr:housenumber": "6218",
+        "addr:postcode": "11219",
+        "addr:street": "New Utrecht Avenue",
+        "alt_name": "Community Financial Service Centers",
+        "name": "CFSC",
+        "office": "financial",
+        "phone": "+1-718-232-7848",
+        "website": "https://locations.cfsc.com/cfsc-checks-cashed-new-utrecht-29aac53a7e1a"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9972838,
+          40.6256772
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12453458405",
+      "properties": {
+        "@id": "node/12453458405",
+        "addr:city": "New York",
+        "addr:housenumber": "160",
+        "addr:postcode": "10017",
+        "addr:state": "NY",
+        "addr:street": "East 45th Street",
+        "amenity": "payment_centre",
+        "check_date": "2026-03-11",
+        "name": "CFSC Checks Cashed",
+        "opening_hours": "Mo-Sa 06:45-24:00; Su off",
+        "payment:cash": "yes",
+        "payment:contactless": "yes",
+        "payment:credit_cards": "yes",
+        "payment:debit_cards": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9735338,
+          40.7527845
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12569299173",
+      "properties": {
+        "@id": "node/12569299173",
+        "addr:housenumber": "6113A",
+        "addr:street": "18th Avenue",
+        "amenity": "payment_centre",
+        "check_date": "2025-02-08",
+        "name": "18 Ave Check Cashing",
+        "payment:cash": "yes",
+        "payment:credit_cards": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9880211,
+          40.6210663
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12986702942",
+      "properties": {
+        "@id": "node/12986702942",
+        "amenity": "money_transfer",
+        "brand": "PLS Financial Services",
+        "brand:wikidata": "Q126717580",
+        "name": "PLS",
+        "shop": "money_lender"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.076856,
+          40.6379053
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12988631959",
+      "properties": {
+        "@id": "node/12988631959",
+        "brand": "PLS Financial Services",
+        "brand:wikidata": "Q126717580",
+        "name": "PLS",
+        "shop": "money_lender"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1339192,
+          40.6370257
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13048630562",
+      "properties": {
+        "@id": "node/13048630562",
+        "name": "CFSC Checks Cashed",
+        "shop": "money_lender"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.0800582,
+          40.6242096
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13049111474",
+      "properties": {
+        "@id": "node/13049111474",
+        "brand": "Payomatic",
+        "brand:wikidata": "Q48742899",
+        "name": "Payomatic",
+        "shop": "money_lender"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.8972132,
+          40.7006834
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13072907707",
+      "properties": {
+        "@id": "node/13072907707",
+        "brand": "PLS Financial Services",
+        "brand:wikidata": "Q126717580",
+        "name": "PLS",
+        "shop": "money_lender"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1311462,
+          40.6128053
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13095002408",
+      "properties": {
+        "@id": "node/13095002408",
+        "alt_name": "Pay-o-matic",
+        "name": "Payomatic",
+        "office": "financial",
+        "opening_hours": "Mo 07:00-21:00, Tu-We 07:00-22:00, Th 06:00-22:00, Fr 06:00-23:00, Sa 08:00-22:00, Su 08:00-20:00",
+        "phone": "+1-516-496-1970",
+        "website": "https://www.payomatic.com/stores/ny/Brooklyn/1294-Fulton-St/125/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9242607,
+          40.6788908
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13243761325",
+      "properties": {
+        "@id": "node/13243761325",
+        "brand": "PLS Financial Services",
+        "brand:wikidata": "Q126717580",
+        "name": "PLS",
+        "shop": "money_lender"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9921663,
+          40.748553
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13386975438",
+      "properties": {
+        "@id": "node/13386975438",
+        "brand": "PLS Financial Services",
+        "brand:wikidata": "Q126717580",
+        "name": "PLS",
+        "shop": "money_lender"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.8714483,
+          40.7532453
+        ]
+      }
+    }
+  ]
+}

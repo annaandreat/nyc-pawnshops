@@ -1,0 +1,263 @@
+NTA2020,NTA_Name,Borough,Median_Household_Income,AFS_Providers
+BK0101,Greenpoint,Brooklyn,"$127,598",1
+BK0102,Williamsburg,Brooklyn,"$148,882",2
+BK0103,South Williamsburg,Brooklyn,"$ 46,630",1
+BK0104,East Williamsburg,Brooklyn,"$ 83,018",0
+BK0201,Brooklyn Heights,Brooklyn,"$184,171",0
+BK0202,Downtown Brooklyn-DUMBO-Boerum Hill,Brooklyn,"$166,939",1
+BK0203,Fort Greene,Brooklyn,"$115,466",2
+BK0204,Clinton Hill,Brooklyn,"$122,880",1
+BK0261,Brooklyn Navy Yard,Brooklyn,NA,0
+BK0301,Bedford-Stuyvesant (West),Brooklyn,"$ 89,050",1
+BK0302,Bedford-Stuyvesant (East),Brooklyn,"$ 75,023",4
+BK0401,Bushwick (West),Brooklyn,"$ 93,200",1
+BK0402,Bushwick (East),Brooklyn,"$ 77,142",2
+BK0471,The Evergreens Cemetery,Brooklyn,NA,0
+BK0501,Cypress Hills,Brooklyn,"$ 66,734",3
+BK0502,East New York (North),Brooklyn,"$ 61,495",2
+BK0503,East New York-New Lots,Brooklyn,"$ 53,236",2
+BK0504,Spring Creek-Starrett City,Brooklyn,"$ 37,582",0
+BK0505,East New York-City Line,Brooklyn,"$ 53,462",2
+BK0571,Highland Park-Cypress Hills Cemeteries (South),Brooklyn,NA,0
+BK0601,Carroll Gardens-Cobble Hill-Gowanus-Red Hook,Brooklyn,"$135,227",2
+BK0602,Park Slope,Brooklyn,"$196,734",0
+BK0701,Windsor Terrace-South Slope,Brooklyn,"$148,529",0
+BK0702,Sunset Park (West),Brooklyn,"$ 87,518",3
+BK0703,Sunset Park (Central),Brooklyn,"$ 64,893",4
+BK0771,Green-Wood Cemetery,Brooklyn,NA,0
+BK0801,Prospect Heights,Brooklyn,"$171,204",0
+BK0802,Crown Heights (North),Brooklyn,"$ 78,998",2
+BK0891,Lincoln Terrace Park,Brooklyn,NA,0
+BK0901,Crown Heights (South),Brooklyn,"$ 79,365",4
+BK0902,Prospect Lefferts Gardens-Wingate,Brooklyn,"$ 74,998",3
+BK1001,Bay Ridge,Brooklyn,"$ 94,457",3
+BK1002,Dyker Heights,Brooklyn,"$ 77,997",0
+BK1061,Fort Hamilton,Brooklyn,"$122,157",0
+BK1091,Dyker Beach Park,Brooklyn,NA,0
+BK1101,Bensonhurst,Brooklyn,"$ 67,890",2
+BK1102,Bath Beach,Brooklyn,"$ 69,292",0
+BK1103,Gravesend (West),Brooklyn,"$ 73,561",0
+BK1201,Sunset Park (East)-Borough Park (West),Brooklyn,"$ 64,152",0
+BK1202,Borough Park,Brooklyn,"$ 56,210",3
+BK1203,Kensington,Brooklyn,"$ 88,730",0
+BK1204,Mapleton-Midwood (West),Brooklyn,"$ 72,120",1
+BK1301,Gravesend (South),Brooklyn,"$ 55,667",0
+BK1302,Coney Island-Sea Gate,Brooklyn,"$ 42,647",4
+BK1303,Brighton Beach,Brooklyn,"$ 45,003",2
+BK1391,Calvert Vaux Park,Brooklyn,NA,0
+BK1401,Flatbush,Brooklyn,"$ 82,674",1
+BK1402,Flatbush (West)-Ditmas Park-Parkville,Brooklyn,"$ 88,630",0
+BK1403,Midwood,Brooklyn,"$ 73,351",1
+BK1501,Gravesend (East)-Homecrest,Brooklyn,"$ 70,964",3
+BK1502,Madison,Brooklyn,"$ 73,803",0
+BK1503,Sheepshead Bay-Manhattan Beach-Gerritsen Beach,Brooklyn,"$ 72,244",0
+BK1601,Ocean Hill,Brooklyn,"$ 57,856",1
+BK1602,Brownsville,Brooklyn,"$ 37,831",3
+BK1701,East Flatbush-Erasmus,Brooklyn,"$ 72,429",2
+BK1702,East Flatbush-Farragut,Brooklyn,"$ 84,201",0
+BK1703,East Flatbush-Rugby,Brooklyn,"$ 68,211",1
+BK1704,East Flatbush-Remsen Village,Brooklyn,"$ 56,344",3
+BK1771,Holy Cross Cemetery,Brooklyn,NA,0
+BK1801,Flatlands,Brooklyn,"$ 85,717",1
+BK1802,Marine Park-Mill Basin-Bergen Beach,Brooklyn,"$109,926",3
+BK1803,Canarsie,Brooklyn,"$ 80,486",6
+BK1891,Marine Park-Plumb Island,Brooklyn,NA,0
+BK1892,McGuire Fields,Brooklyn,NA,0
+BK1893,Canarsie Park & Pier,Brooklyn,NA,0
+BK5591,Prospect Park,Brooklyn,NA,0
+BK5691,Barren Island-Floyd Bennett Field,Brooklyn,"$137,498",0
+BK5692,Jamaica Bay (West),Brooklyn,NA,0
+BK5693,Shirley Chisholm State Park,Brooklyn,NA,0
+BX0101,Mott Haven-Port Morris,Bronx,"$ 28,469",2
+BX0102,Melrose,Bronx,"$ 30,408",5
+BX0201,Hunts Point,Bronx,"$ 40,189",0
+BX0202,Longwood,Bronx,"$ 38,370",4
+BX0291,North & South Brother Islands,Bronx,NA,0
+BX0301,Morrisania,Bronx,"$ 31,692",0
+BX0302,Claremont Village-Claremont (East),Bronx,"$ 32,407",2
+BX0303,Crotona Park East,Bronx,"$ 39,541",0
+BX0391,Crotona Park,Bronx,NA,0
+BX0401,Concourse-Concourse Village,Bronx,"$ 45,013",1
+BX0402,Highbridge,Bronx,"$ 48,135",0
+BX0403,Mount Eden-Claremont (West),Bronx,"$ 42,513",0
+BX0491,Yankee Stadium-Macombs Dam Park,Bronx,NA,0
+BX0492,Claremont Park,Bronx,NA,0
+BX0501,University Heights (South)-Morris Heights,Bronx,"$ 33,351",2
+BX0502,Mount Hope,Bronx,"$ 40,251",0
+BX0503,Fordham Heights,Bronx,"$ 38,554",2
+BX0601,West Farms,Bronx,"$ 31,384",0
+BX0602,Tremont,Bronx,"$ 37,331",2
+BX0603,Belmont,Bronx,"$ 30,258",2
+BX0701,University Heights (North)-Fordham,Bronx,"$ 43,073",0
+BX0702,Bedford Park,Bronx,"$ 43,942",0
+BX0703,Norwood,Bronx,"$ 51,470",1
+BX0801,Kingsbridge Heights-Van Cortlandt Village,Bronx,"$ 58,481",0
+BX0802,Kingsbridge-Marble Hill,Bronx,"$ 52,293",0
+BX0803,Riverdale-Spuyten Duyvil,Bronx,"$107,043",0
+BX0901,Soundview-Bruckner-Bronx River,Bronx,"$ 42,040",4
+BX0902,Soundview-Clason Point,Bronx,"$ 55,340",0
+BX0903,Castle Hill-Unionport,Bronx,"$ 51,157",0
+BX0904,Parkchester,Bronx,"$ 58,089",0
+BX0991,Soundview Park,Bronx,NA,0
+BX1001,Westchester Square,Bronx,"$ 54,172",0
+BX1002,Throgs Neck-Schuylerville,Bronx,"$ 81,773",1
+BX1003,Pelham Bay-Country Club-City Island,Bronx,"$ 79,062",0
+BX1004,Co-op City,Bronx,"$ 61,713",1
+BX1071,Hart Island,Bronx,NA,0
+BX1091,Ferry Point Park-St. Raymond Cemetery,Bronx,NA,0
+BX1101,Pelham Parkway-Van Nest,Bronx,"$ 66,833",1
+BX1102,Morris Park,Bronx,"$ 77,255",0
+BX1103,Pelham Gardens,Bronx,"$ 90,295",0
+BX1104,Allerton,Bronx,"$ 43,483",0
+BX1161,Hutchinson Metro Center,Bronx,NA,0
+BX1201,Williamsbridge-Olinville,Bronx,"$ 54,118",3
+BX1202,Eastchester-Edenwald-Baychester,Bronx,"$ 73,166",1
+BX1203,Wakefield-Woodlawn,Bronx,"$ 81,415",2
+BX1271,Woodlawn Cemetery,Bronx,NA,0
+BX2691,Van Cortlandt Park,Bronx,NA,0
+BX2791,Bronx Park,Bronx,"$ 44,998",0
+BX2891,Pelham Bay Park,Bronx,"$161,249",0
+MN0101,Financial District-Battery Park City,Manhattan,"$199,720",0
+MN0102,Tribeca-Civic Center,Manhattan,"$200,000",0
+MN0191,The Battery-Governors Island-Ellis Island-Liberty Island,Manhattan,NA,0
+MN0201,SoHo-Little Italy-Hudson Square,Manhattan,"$140,381",2
+MN0202,Greenwich Village,Manhattan,"$174,683",0
+MN0203,West Village,Manhattan,"$177,518",2
+MN0301,Chinatown-Two Bridges,Manhattan,"$ 33,366",0
+MN0302,Lower East Side,Manhattan,"$ 60,429",1
+MN0303,East Village,Manhattan,"$ 83,758",2
+MN0401,Chelsea-Hudson Yards,Manhattan,"$126,659",0
+MN0402,Hell's Kitchen,Manhattan,"$106,979",1
+MN0501,Midtown South-Flatiron-Union Square,Manhattan,"$188,655",5
+MN0502,Midtown-Times Square,Manhattan,"$154,435",14
+MN0601,Stuyvesant Town-Peter Cooper Village,Manhattan,"$159,982",0
+MN0602,Gramercy,Manhattan,"$153,707",0
+MN0603,Murray Hill-Kips Bay,Manhattan,"$129,328",1
+MN0604,East Midtown-Turtle Bay,Manhattan,"$174,433",1
+MN0661,United Nations,Manhattan,NA,0
+MN0701,Upper West Side-Lincoln Square,Manhattan,"$161,732",0
+MN0702,Upper West Side (Central),Manhattan,"$159,833",0
+MN0703,Upper West Side-Manhattan Valley,Manhattan,"$ 99,480",0
+MN0801,Upper East Side-Lenox Hill-Roosevelt Island,Manhattan,"$135,726",0
+MN0802,Upper East Side-Carnegie Hill,Manhattan,"$200,000",0
+MN0803,Upper East Side-Yorkville,Manhattan,"$145,878",0
+MN0901,Morningside Heights,Manhattan,"$ 75,194",0
+MN0902,Manhattanville-West Harlem,Manhattan,"$ 47,740",0
+MN0903,Hamilton Heights-Sugar Hill,Manhattan,"$ 66,611",3
+MN1001,Harlem (South),Manhattan,"$ 78,965",0
+MN1002,Harlem (North),Manhattan,"$ 48,077",0
+MN1101,East Harlem (South),Manhattan,"$ 40,653",2
+MN1102,East Harlem (North),Manhattan,"$ 43,963",2
+MN1191,Randall's Island,Manhattan,NA,0
+MN1201,Washington Heights (South),Manhattan,"$ 57,271",1
+MN1202,Washington Heights (North),Manhattan,"$ 78,108",5
+MN1203,Inwood,Manhattan,"$ 68,176",0
+MN1291,Highbridge Park,Manhattan,NA,0
+MN1292,Inwood Hill Park,Manhattan,NA,0
+MN6491,Central Park,Manhattan,NA,0
+QN0101,Astoria (North)-Ditmars-Steinway,Queens,"$102,293",1
+QN0102,Old Astoria-Hallets Point,Queens,"$ 84,443",0
+QN0103,Astoria (Central),Queens,"$102,015",0
+QN0104,Astoria (East)-Woodside (North),Queens,"$ 81,446",0
+QN0105,Queensbridge-Ravenswood-Dutch Kills,Queens,"$ 67,506",1
+QN0151,Rikers Island,Bronx,NA,0
+QN0161,Sunnyside Yards (North),Queens,"$182,893",0
+QN0171,St. Michael's Cemetery,Queens,NA,0
+QN0191,Astoria Park,Queens,NA,0
+QN0201,Long Island City-Hunters Point,Queens,"$175,956",5
+QN0202,Sunnyside,Queens,"$ 78,199",3
+QN0203,Woodside,Queens,"$ 75,770",2
+QN0261,Sunnyside Yards (South),Queens,NA,0
+QN0271,Calvary & Mount Zion Cemeteries,Queens,NA,0
+QN0301,Jackson Heights,Queens,"$ 79,177",1
+QN0302,East Elmhurst,Queens,"$ 81,977",0
+QN0303,North Corona,Queens,"$ 78,736",5
+QN0401,Elmhurst,Queens,"$ 71,312",10
+QN0402,Corona,Queens,"$ 67,532",1
+QN0501,Maspeth,Queens,"$ 87,279",2
+QN0502,Ridgewood,Queens,"$ 86,939",4
+QN0503,Glendale,Queens,"$ 93,752",0
+QN0504,Middle Village,Queens,"$ 96,185",0
+QN0571,Mount Olivet & All Faiths Cemeteries,Queens,NA,0
+QN0572,Middle Village Cemetery,Queens,NA,0
+QN0573,St. John Cemetery,Queens,NA,0
+QN0574,Highland Park-Cypress Hills Cemeteries (North),Queens,"$174,998",0
+QN0601,Rego Park,Queens,"$ 84,547",0
+QN0602,Forest Hills,Queens,"$105,202",0
+QN0701,College Point,Queens,"$ 87,873",1
+QN0702,Whitestone-Beechhurst,Queens,"$ 98,067",0
+QN0703,Bay Terrace-Clearview,Queens,"$101,218",0
+QN0704,Murray Hill-Broadway Flushing,Queens,"$ 71,378",0
+QN0705,East Flushing,Queens,"$ 60,108",0
+QN0706,Queensboro Hill,Queens,"$ 75,730",0
+QN0707,Flushing-Willets Point,Queens,"$ 55,241",9
+QN0761,Fort Totten,Queens,NA,0
+QN0791,Kissena Park,Queens,NA,0
+QN0801,Kew Gardens Hills,Queens,"$ 82,197",0
+QN0802,Pomonok-Electchester-Hillcrest,Queens,"$ 75,053",0
+QN0803,Fresh Meadows-Utopia,Queens,"$ 95,445",0
+QN0804,Jamaica Estates-Holliswood,Queens,"$ 86,673",1
+QN0805,Jamaica Hills-Briarwood,Queens,"$ 90,746",0
+QN0871,Mount Hebron & Cedar Grove Cemeteries,Queens,NA,0
+QN0891,Cunningham Park,Queens,NA,0
+QN0901,Kew Gardens,Queens,"$ 91,112",0
+QN0902,Richmond Hill,Queens,"$ 88,633",1
+QN0903,South Richmond Hill,Queens,"$ 87,781",0
+QN0904,Ozone Park (North),Queens,"$ 82,280",2
+QN0905,Woodhaven,Queens,"$ 91,560",0
+QN1001,South Ozone Park,Queens,"$ 99,532",2
+QN1002,Ozone Park,Queens,"$ 85,737",1
+QN1003,Howard Beach-Lindenwood,Queens,"$ 95,571",0
+QN1091,Spring Creek Park,Queens,NA,0
+QN1101,Auburndale,Queens,"$ 94,957",0
+QN1102,Bayside,Queens,"$108,825",0
+QN1103,Douglaston-Little Neck,Queens,"$120,543",0
+QN1104,Oakland Gardens-Hollis Hills,Queens,"$ 99,300",0
+QN1191,Alley Pond Park,Queens,NA,0
+QN1201,Jamaica,Queens,"$ 61,328",7
+QN1202,South Jamaica,Queens,"$ 75,431",1
+QN1203,Baisley Park,Queens,"$ 85,890",2
+QN1204,Springfield Gardens (North)-Rochdale Village,Queens,"$ 71,799",0
+QN1205,St. Albans,Queens,"$100,500",0
+QN1206,Hollis,Queens,"$ 84,678",0
+QN1301,Glen Oaks-Floral Park-New Hyde Park,Queens,"$110,721",0
+QN1302,Bellerose,Queens,"$103,361",0
+QN1303,Queens Village,Queens,"$ 99,727",0
+QN1304,Cambria Heights,Queens,"$110,707",0
+QN1305,Laurelton,Queens,"$116,713",3
+QN1306,Springfield Gardens (South)-Brookville,Queens,"$115,600",3
+QN1307,Rosedale,Queens,"$119,938",5
+QN1371,Montefiore Cemetery,Queens,NA,0
+QN1401,Far Rockaway-Bayswater,Queens,"$ 58,059",0
+QN1402,Rockaway Beach-Arverne-Edgemere,Queens,"$ 53,739",0
+QN1403,Breezy Point-Belle Harbor-Rockaway Park-Broad Channel,Queens,"$112,788",0
+QN1491,Rockaway Community Park,Queens,NA,0
+QN8081,LaGuardia Airport,Queens,NA,0
+QN8191,Flushing Meadows-Corona Park,Queens,NA,0
+QN8291,Forest Park,Queens,NA,0
+QN8381,John F. Kennedy International Airport,Queens,NA,0
+QN8491,Jamaica Bay (East),Queens,NA,0
+QN8492,Jacob Riis Park-Fort Tilden-Breezy Point Tip,Queens,"$200,000",0
+SI0101,St. George-New Brighton,Staten Island,"$ 69,206",1
+SI0102,Tompkinsville-Stapleton-Clifton-Fox Hills,Staten Island,"$ 54,749",1
+SI0103,Rosebank-Shore Acres-Park Hill,Staten Island,"$ 71,744",1
+SI0104,West New Brighton-Silver Lake-Grymes Hill,Staten Island,"$102,754",0
+SI0105,Westerleigh-Castleton Corners,Staten Island,"$119,612",1
+SI0106,Port Richmond,Staten Island,"$ 79,604",1
+SI0107,Mariner's Harbor-Arlington-Graniteville,Staten Island,"$ 90,696",1
+SI0191,Snug Harbor,Staten Island,"$109,557",0
+SI0201,Grasmere-Arrochar-South Beach-Dongan Hills,Staten Island,"$ 83,915",0
+SI0202,New Dorp-Midland Beach,Staten Island,"$ 93,730",1
+SI0203,Todt Hill-Emerson Hill-Lighthouse Hill-Manor Heights,Staten Island,"$109,957",0
+SI0204,New Springville-Willowbrook-Bulls Head-Travis,Staten Island,"$ 95,671",1
+SI0291,Freshkills Park (North),Staten Island,NA,0
+SI0301,Oakwood-Richmondtown,Staten Island,"$104,078",0
+SI0302,Great Kills-Eltingville,Staten Island,"$122,607",1
+SI0303,Arden Heights-Rossville,Staten Island,"$110,415",0
+SI0304,Annadale-Huguenot-Prince's Bay-Woodrow,Staten Island,"$112,698",0
+SI0305,Tottenville-Charleston,Staten Island,"$142,013",2
+SI0391,Freshkills Park (South),Staten Island,"$158,332",0
+SI9561,Fort Wadsworth,Staten Island,"$ 72,939",0
+SI9591,Hoffman & Swinburne Islands,Staten Island,NA,0
+SI9592,Miller Field,Staten Island,"$103,905",0
+SI9593,Great Kills Park,Staten Island,NA,0
