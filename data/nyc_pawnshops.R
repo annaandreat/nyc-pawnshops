@@ -135,9 +135,7 @@ summary(nta_data %>%
             bachelors_or_higher_pct
           ))
 
-names(nta_data)
-
-# check for duplicate ntas
+# check for duplicate NTAs
 nta_data %>%
   count(GeoID) %>%
   filter(n > 1)
@@ -150,8 +148,6 @@ summary(nta_data %>%
 
 # loading in joined dataset from QGIS
 nta_afs <- read_csv("data/nta_afs_socioeconomic.csv")
-
-glimpse(nta_afs)
 
 # renaming variables
 nta_analysis <- nta_afs %>%
@@ -179,7 +175,43 @@ nta_analysis_populated <- nta_analysis %>%
 
 nrow(nta_analysis_populated)
 
-# FOREIGN-BORN POPULATION & AFS DENSITY ANALYSIS #
+###################################
+#  MHI AND AFS DENSITY ANALYSIS   #
+
+
+# Pearson correlation — all NYC NTAs
+income_cor_all <- cor.test(
+  nta_analysis_populated$median_income,
+  nta_analysis_populated$AFS_SQMI,
+  method = "pearson"
+)
+
+# Pearson correlation — excluding Manhattan
+income_no_manhattan <- nta_analysis_populated %>%
+  filter(boroname != "Manhattan")
+
+income_cor_no_manhattan <- cor.test(
+  income_no_manhattan$median_income,
+  income_no_manhattan$AFS_SQMI,
+  method = "pearson"
+)
+
+# Compare results
+data.frame(
+  Sample = c("All NYC NTAs", "Excluding Manhattan"),
+  N = c(nrow(nta_analysis_populated), nrow(income_no_manhattan)),
+  Pearson_r = c(
+    unname(income_cor_all$estimate),
+    unname(income_cor_no_manhattan$estimate)
+  ),
+  P_value = c(
+    income_cor_all$p.value,
+    income_cor_no_manhattan$p.value
+  )
+)
+
+##################################################
+#   FOREIGN BORN POP AND AFS DENSITY ANALYSIS    #
 
 # Pearson correlation — all NYC NTAs
 cor_all <- cor.test(
@@ -198,7 +230,7 @@ cor_no_manhattan <- cor.test(
   method = "pearson"
 )
 
-# Compare results
+# compare results
 r_all <- unname(cor_all$estimate)
 r_no_manhattan <- unname(cor_no_manhattan$estimate)
 
@@ -209,15 +241,16 @@ data.frame(
   P_value = c(cor_all$p.value, cor_no_manhattan$p.value)
 )
 
-# Calculate absolute and percentage increase
+# calculate absolute and percentage increase
 r_increase <- r_no_manhattan - r_all
 percentage_increase <- (r_increase / abs(r_all)) * 100
 
 r_increase
 percentage_increase
 
-# FOREIGN-BORN POPULATION & AFS DENSITY SCATTERPLOT #
-
+####################################################
+#.  FOREIGN BORN % AND AFS DENSITY SCATTERPLOT    #
+###################################################
 
 # removing observations with missing values
 plot_data <- nta_analysis_populated %>%
@@ -282,7 +315,7 @@ afs_foreign_born_scatterplot <- ggplot(
 # display graph
 afs_foreign_born_scatterplot
 
-# save high resolution image
+# save image
 ggsave(
   "AFS_foreign_born_scatterplot.png",
   plot = afs_foreign_born_scatterplot,
@@ -305,4 +338,94 @@ top_10_afs <- nta_analysis_populated %>%
   )
 
 top_10_afs
+
+# aggregate afs counts and population by borough
+borough_afs <- nta_analysis_populated %>%
+  group_by(boroname) %>%
+  summarise(
+    AFS_COUNT = sum(AFS_COUNT, na.rm = TRUE),
+    total_population = sum(total_population, na.rm = TRUE)
+  ) %>%
+  mutate(
+    AFS_PER_100K = (AFS_COUNT / total_population) * 100000
+  ) %>%
+  arrange(desc(AFS_PER_100K))
+
+borough_afs
+
+# bar chart: afs providers by borough #
+
+borough_chart <- ggplot(
+  borough_afs,
+  aes(
+    x = reorder(boroname, AFS_PER_100K),
+    y = AFS_PER_100K
+  )
+) +
+  
+  # borough bars
+  geom_col(
+    fill = "#E5A04B",
+    width = 0.65
+  ) +
+  
+  # value labels
+  geom_text(
+    aes(label = sprintf("%.2f", AFS_PER_100K)),
+    hjust = -0.3,
+    color = "#F2F0E9",
+    size = 3.5
+  ) +
+  
+  # horizontal bars
+  coord_flip() +
+  
+  # chart labels
+  labs(
+    title = "Brooklyn and Queens Have the Highest Rates of AFS Providers",
+    subtitle = "AFS providers per 100,000 residents, by borough",
+    x = NULL,
+    y = NULL
+  ) +
+  
+  # graph styling
+  theme_minimal() +
+  
+  theme(
+    plot.background = element_rect(
+      fill = "#323434",
+      color = NA
+    ),
+    panel.background = element_rect(
+      fill = "#323434",
+      color = NA
+    ),
+    panel.grid.major = element_line(
+      color = "#555959",
+      linewidth = 0.4
+    ),
+    panel.grid.minor = element_blank(),
+    axis.text = element_text(
+      color = "#F2F0E9",
+      size = 10
+    ),
+    axis.title = element_blank(),
+    plot.title = element_text(
+      color = "#F2F0E9",
+      face = "bold",
+      size = 13
+    ),
+    plot.subtitle = element_text(
+      color = "#F2F0E9",
+      size = 10
+    ),
+    plot.caption = element_blank(),
+    plot.margin = margin(20, 35, 20, 20)
+  ) +
+  
+  scale_y_continuous(
+    expand = expansion(mult = c(0, 0.18))
+  )
+
+borough_chart
 
